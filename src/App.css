@@ -1,0 +1,47 @@
+/*Estilo general */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 20px;
+}
+
+/* Cuadricula de productos */
+.products-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* Tarjeta de producto */
+.product-card {
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  cursor: pointer;
+}
+
+/* Imagen */
+.product-card img {
+  height: 150px;
+  object-fit: contain;
+}
+
+/* Titulo */
+.product-card h3 {
+  font-size: 16px;
+}
+
+/* Boton de modal */
+.modal-button {
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-bottom: 15px;
+  transition: 0.2s;
+}
+
+.modal-button:hover {
+  transform: scale(1.05);
+}
